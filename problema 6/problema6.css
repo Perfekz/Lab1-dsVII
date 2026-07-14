@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    background-color: #e4eeed;
+}
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font: 28px Arial, sans-serif;
+    font-weight: bold;
+}
+.calculadoraTotal {
+    width: 300px;
+    margin: 0 auto;
+}
+.numpad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    flex: 3;
+}
+.operaciones {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;  
+    flex: 1;
+}
+.upperCalc {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.lowerCalc {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+}
+.botonIgual {
+    flex: 1;
+    background-color: #4CAF50;
+    color: white;
+    border: 1px solid #4CAF50; 
+    padding: 20px;
+    text-align: center;
+    font: 18px Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-sizing: border-box;    
+}
+.botonIgual:hover {
+    background-color: #45a049;
+    border-color: #45a049; 
+}
+.boton {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+    font: 18px Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-sizing: border-box;
+    flex: 1;    
+}
+.boton:hover {
+    background-color: #e0e0e0;
+    border-color: #999; 
+}
+.resultado {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 20px;
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    height: 40px;        
+    overflow: hidden;       /* esconde cualquier cosa que se desborde */
+    white-space: nowrap;    /* mantiene la expresión en una sola línea */
+    display: flex;           
+    align-items: center;
+    justify-content: flex-end;  /* alinea el texto a la derecha */
+}
